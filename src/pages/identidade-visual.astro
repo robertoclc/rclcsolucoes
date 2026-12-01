@@ -1,0 +1,359 @@
+
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+
+const title = "Identidade Visual | RCLC – Soluções";
+const description =
+  "Criação de identidade visual para empresas, com logotipo, cores e elementos gráficos que ajudam a construir uma marca reconhecível e profissional.";
+
+const whatsapp =
+  "https://wa.me/5521993548498?text=Ol%C3%A1!%20Tenho%20interesse%20em%20criar%20ou%20renovar%20a%20identidade%20visual%20da%20minha%20empresa.";
+---
+
+<Layout title={title} description={description}>
+  <div class="page">
+    <Header />
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1>IDENTIDADE VISUAL</h1>
+
+          <h2>
+            Uma marca bem apresentada começa por uma
+            <span> identidade visual consistente.</span>
+          </h2>
+
+          <p>
+            Desenvolva uma apresentação visual que represente sua empresa,
+            valorize sua marca e ajude seu negócio a ser reconhecido pelos
+            clientes em diferentes canais de comunicação.
+          </p>
+
+          <a class="button" href={whatsapp} target="_blank" rel="noopener noreferrer">
+            Solicite uma proposta
+          </a>
+        </div>
+      </section>
+
+      <section class="services">
+        <div class="container">
+          <h2>Elementos que dão personalidade à sua marca</h2>
+
+          <div class="services-grid">
+            <article>
+              <span>01</span>
+              <h3>Criação de logotipo</h3>
+              <p>
+                Desenvolva um símbolo e uma apresentação visual que representem
+                a identidade e a personalidade da sua empresa.
+              </p>
+            </article>
+
+            <article>
+              <span>02</span>
+              <h3>Cores e elementos visuais</h3>
+              <p>
+                Defina combinações de cores, fontes e elementos gráficos que
+                ajudem a manter uma comunicação visual reconhecível.
+              </p>
+            </article>
+
+            <article>
+              <span>03</span>
+              <h3>Aplicações da marca</h3>
+              <p>
+                Leve a identidade da sua empresa para cartões, papelaria,
+                materiais gráficos e canais digitais.
+              </p>
+            </article>
+          </div>
+
+          <div class="gallery">
+            <img
+              src="/images/identidade-visual-mosaico.png"
+              alt="Exemplos ilustrativos de identidade visual, logotipo, cartão de visitas, papelaria e paleta de cores"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="benefits">
+        <div class="container">
+          <div>
+            <h2>Sua marca merece ser reconhecida.</h2>
+            <p>
+              Uma identidade visual bem construída transmite profissionalismo,
+              cria unidade na comunicação e ajuda sua empresa a se destacar
+              na apresentação de seus produtos e serviços.
+            </p>
+          </div>
+
+          <ul>
+            <li>Apresentação visual alinhada ao negócio</li>
+            <li>Maior reconhecimento da marca</li>
+            <li>Padronização dos materiais de comunicação</li>
+            <li>Aplicação em materiais impressos e digitais</li>
+            <li>Mais consistência na presença da empresa</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="final-cta">
+        <div class="container">
+          <h2>Vamos dar uma identidade à sua marca?</h2>
+          <p>
+            Conte para a RCLC o que sua empresa precisa e solicite uma proposta.
+          </p>
+          <a class="button" href={whatsapp} target="_blank" rel="noopener noreferrer">
+            Fale com a RCLC pelo WhatsApp
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <Footer />
+  </div>
+</Layout>
+
+<style>
+  .page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  main {
+    flex: 1;
+  }
+
+  .container {
+    width: min(1120px, calc(100% - 40px));
+    margin: 0 auto;
+  }
+
+  .hero {
+    padding: 65px 0 70px;
+    background: linear-gradient(135deg, #f1f7fd 0%, #ffffff 75%);
+  }
+
+  .hero h1 {
+    margin: 0 0 18px;
+    color: #1677d2;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.12;
+    font-weight: 700;
+    letter-spacing: -0.035em;
+  }
+
+  .hero h2 {
+    max-width: 850px;
+    margin: 0;
+    color: #10243f;
+    font-size: clamp(1.5rem, 2.8vw, 2.15rem);
+    line-height: 1.3;
+    font-weight: 500;
+  }
+
+  .hero h2 span {
+    color: #1677d2;
+  }
+
+  .hero p {
+    max-width: 720px;
+    margin: 18px 0 25px;
+    color: #637287;
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 23px;
+    border-radius: 7px;
+    background: #1677d2;
+    color: #ffffff;
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s ease;
+  }
+
+  .button:hover {
+    background: #1268b9;
+  }
+
+  .services {
+    padding: 55px 0 60px;
+    background: #ffffff;
+  }
+
+  .services > .container > h2,
+  .benefits h2,
+  .final-cta h2 {
+    margin: 0;
+    color: #10243f;
+    font-size: clamp(1.55rem, 2.5vw, 2rem);
+    line-height: 1.25;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 28px;
+  }
+
+  .services-grid article {
+    padding: 23px;
+    border: 1px solid #e3eaf2;
+    border-radius: 10px;
+    background: #ffffff;
+  }
+
+  .services-grid article span {
+    color: #1677d2;
+    font-size: 0.82rem;
+    font-weight: 700;
+  }
+
+  .services-grid h3 {
+    margin: 12px 0 8px;
+    color: #10243f;
+    font-size: 1.08rem;
+  }
+
+  .services-grid p {
+    margin: 0;
+    color: #637287;
+    font-size: 0.91rem;
+    line-height: 1.6;
+  }
+
+  .gallery {
+    margin-top: 30px;
+    overflow: hidden;
+    border-radius: 10px;
+  }
+
+  .gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .benefits {
+    padding: 50px 0;
+    background: #f4f8fc;
+  }
+
+  .benefits .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+  }
+
+  .benefits p {
+    margin: 14px 0 0;
+    color: #637287;
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .benefits ul {
+    display: grid;
+    gap: 13px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .benefits li {
+    position: relative;
+    padding-left: 25px;
+    color: #53657b;
+    font-size: 0.93rem;
+    line-height: 1.5;
+  }
+
+  .benefits li::before {
+    position: absolute;
+    left: 0;
+    color: #1677d2;
+    content: "✓";
+    font-weight: 700;
+  }
+
+  .final-cta {
+    padding: 55px 0;
+    background: linear-gradient(135deg, #f1f7fd 0%, #ffffff 100%);
+    text-align: center;
+  }
+
+  .final-cta p {
+    margin: 13px 0 22px;
+    color: #637287;
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  @media (max-width: 800px) {
+    .services-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .benefits .container {
+      grid-template-columns: 1fr;
+      gap: 25px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .container {
+      width: min(100% - 30px, 1120px);
+    }
+
+    .hero {
+      padding: 42px 0 45px;
+    }
+
+    .hero h1 {
+      font-size: 1.8rem;
+    }
+
+    .hero h2 {
+      font-size: 1.35rem;
+    }
+
+    .hero p {
+      font-size: 0.93rem;
+    }
+
+    .services,
+    .benefits,
+    .final-cta {
+      padding: 42px 0;
+    }
+
+    .services-grid {
+      gap: 13px;
+      margin-top: 22px;
+    }
+
+    .services-grid article {
+      padding: 20px;
+    }
+
+    .gallery {
+      margin-top: 22px;
+      border-radius: 8px;
+    }
+  }
+</style>

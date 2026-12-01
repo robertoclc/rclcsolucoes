@@ -1,3 +1,4 @@
+
 ---
 import Layout from "../layouts/Layout.astro";
 import Header from "../components/Header.astro";
@@ -5,10 +6,10 @@ import Hero from "../components/Hero.astro";
 import Footer from "../components/Footer.astro";
 
 const title =
-  "RCLC – Soluções Gerenciais | Presença Digital, Sites e Google";
+  "RCLC – Soluções | Presença Digital para Empresas";
 
 const description =
-  "A RCLC oferece serviços de presença digital: cadastro e atualização do Perfil da Empresa no Google, criação e atualização de sites e integração com canais digitais.";
+  "A RCLC – Soluções ajuda empresas a fortalecer sua presença digital, apresentar seus produtos e serviços e facilitar o contato com clientes.";
 ---
 
 <Layout title={title} description={description}>
@@ -31,24 +32,30 @@ const description =
           </div>
 
           <div class="google-text">
-            <p class="section-label">SUA EMPRESA NO GOOGLE</p>
+            <h2 class="section-title">SUA EMPRESA NO GOOGLE</h2>
 
-            <h2>
+            <h3 class="google-subtitle">
               Sua empresa está preparada para ser encontrada no Google?
-            </h2>
+            </h3>
 
             <p>
-              Quando clientes procuram produtos e serviços na internet,
-              estar presente no Google e no Google Maps pode fazer a diferença.
-              Mas não basta apenas aparecer: é importante apresentar
-              informações corretas, contatos, horários, fotos e serviços
-              atualizados.
+              Quando alguém procura um produto ou serviço na internet,
+              estar bem apresentado no Google e no Google Maps pode ajudar
+              sua empresa a ganhar visibilidade e conquistar novas
+              oportunidades.
             </p>
 
             <p>
-              A RCLC oferece cadastro, configuração, atualização e melhoria
-              do Perfil da Empresa no Google, também conhecido como Google
-              Meu Negócio.
+              Um perfil completo e atualizado facilita o acesso dos clientes
+              às informações do seu negócio, como endereço, telefone,
+              horários de funcionamento, fotos e serviços oferecidos.
+            </p>
+
+            <p>
+              A RCLC – Soluções realiza o cadastro, a configuração e a
+              otimização do Perfil da Empresa no Google, ajudando seu negócio
+              a transmitir mais confiança e facilitar o contato com
+              potenciais clientes.
             </p>
 
             <a
@@ -93,22 +100,25 @@ const description =
     box-shadow: 0 12px 35px rgba(20, 45, 75, 0.12);
   }
 
-  .section-label {
+  .google-text .section-title {
     margin: 0 0 14px;
-    color: #e87525;
-    font-size: 0.82rem;
-    font-weight: 800;
-    letter-spacing: 1.5px;
+    color: #1677d2;
+    font-size: clamp(2rem, 3.5vw, 2.8rem);
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -0.025em;
   }
 
-  .google-text h2 {
+  .google-text .google-subtitle {
+    max-width: 650px;
     margin: 0 0 22px;
     color: #10243f;
-    font-size: clamp(1.8rem, 3.5vw, 2.5rem);
-    line-height: 1.2;
+    font-size: clamp(1.2rem, 2vw, 1.5rem);
+    line-height: 1.4;
+    font-weight: 500;
   }
 
-  .google-text p:not(.section-label) {
+  .google-text p {
     margin: 0 0 17px;
     color: #637287;
     font-size: 1rem;
@@ -155,8 +165,12 @@ const description =
       margin: 0 auto;
     }
 
-    .google-text h2 {
-      font-size: 1.85rem;
+    .google-text .section-title {
+      font-size: 2rem;
+    }
+
+    .google-text .google-subtitle {
+      font-size: 1.2rem;
     }
   }
 </style>

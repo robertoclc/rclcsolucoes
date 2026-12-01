@@ -1,10 +1,11 @@
+
 ---
 import Layout from "../../layouts/Layout.astro";
 import Header from "../../components/Header.astro";
 import Footer from "../../components/Footer.astro";
 
 const title =
-  "Artigos sobre Google, Sites e Presença Digital | RCLC";
+  "Artigos sobre Google, Sites e Presença Digital | RCLC – Soluções";
 
 const description =
   "Confira dicas e conteúdos da RCLC sobre Perfil da Empresa no Google, antigo Google Meu Negócio, Google Maps, criação de sites e presença digital para empresas.";
@@ -16,7 +17,7 @@ const articles = [
     description:
       "Entenda como manter o Perfil da Empresa no Google atualizado, apresentar seus produtos e serviços e facilitar que os clientes encontrem seu negócio na Pesquisa Google e no Maps.",
     date: "02 de Novembro de 2026",
-    author: "RCLC Soluções Gerenciais",
+    author: "RCLC – Soluções",
     image: "/images/artigo-google-card.png",
     imageAlt: "Ilustração sobre presença de empresas no Google",
     href: "/artigos/google-servicos",
@@ -33,8 +34,8 @@ const articles = [
         <span class="section-label">CONHECIMENTO E INFORMAÇÃO</span>
         <h1>Artigos e dicas para fortalecer sua presença digital</h1>
         <p>
-          Conteúdos práticos sobre tecnologia, Google, sites e soluções
-          digitais para ajudar sua empresa a se apresentar melhor na internet.
+          Conteúdos práticos sobre Google, sites e presença digital para ajudar
+          sua empresa a se apresentar melhor na internet.
         </p>
       </div>
     </section>
@@ -114,38 +115,39 @@ const articles = [
   }
 
   .articles-hero {
-    padding: 75px 0 70px;
+    padding: 60px 0 70px;
     background: #f6f9fc;
   }
 
   .section-label {
     display: block;
-    margin-bottom: 14px;
+    margin: 0 0 10px;
     color: #1677d2;
-    font-size: 0.82rem;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.1;
     font-weight: 700;
-    letter-spacing: 0.12em;
+    letter-spacing: -0.035em;
   }
 
   .articles-hero h1 {
-    max-width: 780px;
-    margin: 0 0 18px;
+    max-width: 760px;
+    margin: 0;
     color: #10243f;
-    font-size: clamp(2rem, 4vw, 3.2rem);
-    line-height: 1.15;
-    letter-spacing: -0.035em;
+    font-size: 1.25rem;
+    line-height: 1.35;
+    font-weight: 500;
   }
 
   .articles-hero p {
     max-width: 720px;
-    margin: 0;
-    color: #596a80;
-    font-size: 1.1rem;
+    margin: 20px 0 0;
+    color: #637287;
+    font-size: 1rem;
     line-height: 1.7;
   }
 
   .articles-section {
-    padding: 70px 0 85px;
+    padding: 60px 0 85px;
     background: #ffffff;
   }
 
@@ -158,19 +160,22 @@ const articles = [
   }
 
   .section-heading .section-label {
-    margin-bottom: 8px;
+    margin-bottom: 10px;
   }
 
   .section-heading h2 {
+    max-width: 760px;
     margin: 0;
     color: #10243f;
-    font-size: clamp(1.7rem, 3vw, 2.2rem);
+    font-size: 1.25rem;
+    line-height: 1.35;
+    font-weight: 500;
   }
 
   .section-heading > p {
     max-width: 400px;
     margin: 0;
-    color: #596a80;
+    color: #637287;
     line-height: 1.6;
   }
 
@@ -255,7 +260,7 @@ const articles = [
 
   .article-content > p {
     margin: 0 0 20px;
-    color: #596a80;
+    color: #637287;
     font-size: 0.95rem;
     line-height: 1.65;
   }
@@ -288,7 +293,7 @@ const articles = [
   .articles-cta p {
     max-width: 680px;
     margin: 0 auto 25px;
-    color: #596a80;
+    color: #637287;
     line-height: 1.7;
   }
 
