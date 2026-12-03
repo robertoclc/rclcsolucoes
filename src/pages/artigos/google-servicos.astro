@@ -3,7 +3,9 @@ import Layout from "../../layouts/Layout.astro";
 import Header from "../../components/Header.astro";
 import Footer from "../../components/Footer.astro";
 
-const author = "RCLC Soluções Gerenciais";
+const author = "Equipe editorial da RCLC – Soluções";
+const authorBio =
+  "A equipe editorial da RCLC – Soluções produz conteúdos informativos sobre Perfil da Empresa no Google, criação de sites e presença digital para empresas.";
 const publishDate = "02 de Novembro de 2026";
 
 const title =
@@ -30,6 +32,7 @@ const whatsappLink =
 
         <div class="article-meta">
           <p>Por <strong>{author}</strong></p>
+          <p class="author-bio">{authorBio}</p>
           <p class="article-date">Publicado em {publishDate}</p>
         </div>
       </div>
@@ -159,7 +162,7 @@ const whatsappLink =
         <h2>Como a RCLC pode ajudar sua empresa?</h2>
 
         <p>
-          A RCLC Soluções Gerenciais oferece serviços de criação, atualização e
+          A RCLC – Soluções oferece serviços de criação, atualização e
           melhoria da presença digital de empresas e comércios. O trabalho pode
           envolver a organização do Perfil da Empresa no Google, revisão de
           informações, inclusão de fotos, apresentação de produtos e serviços
@@ -269,6 +272,14 @@ const whatsappLink =
 
   .article-date {
     color: #8c9ba8;
+  }
+
+  .author-bio {
+    flex-basis: 100%;
+    max-width: 680px;
+    color: #637287;
+    font-size: 0.88rem;
+    line-height: 1.5;
   }
 
   .article-section {

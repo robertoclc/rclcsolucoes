@@ -1,16 +1,16 @@
-﻿
+
 ---
 import Layout from "../layouts/Layout.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 
-const title = "Página não encontrada (404) | RCLC – Soluções Gerenciais";
+const title = "Página não encontrada (404) | RCLC – Soluções";
 
 const description =
   "O endereço acessado não foi encontrado. Volte ao site da RCLC e conheça nossos serviços de Perfil da Empresa no Google, criação de sites e presença digital.";
 ---
 
-<Layout title={title} description={description}>
+<Layout title={title} description={description} robots="noindex, follow" canonical={false}>
   <Header />
 
   <main class="error-page">

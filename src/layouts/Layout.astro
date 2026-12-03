@@ -1,16 +1,20 @@
-﻿
+
 ---
 import "../styles/global.css";
 
 interface Props {
   title?: string;
   description?: string;
+  robots?: string;
+  canonical?: boolean;
 }
 
 const {
   title = "RCLC – Soluções | Presença Digital para Empresas",
   description =
     "A RCLC – Soluções ajuda empresas a fortalecer sua presença digital, apresentar seus produtos e serviços e facilitar o contato com clientes.",
+  robots = "index, follow",
+  canonical = true,
 } = Astro.props;
 
 const siteUrl = "https://rclcsolucoes.com.br";
@@ -22,7 +26,7 @@ const canonicalPath =
 
 const canonicalUrl = new URL(canonicalPath, siteUrl).toString();
 
-const ogImage = `${siteUrl}/logo-rclc.png`;
+const ogImage = `${siteUrl}/images/logo-rclc.webp`;
 ---
 
 <!doctype html>
@@ -42,12 +46,9 @@ const ogImage = `${siteUrl}/logo-rclc.png`;
 
     <meta name="description" content={description} />
 
-    <meta
-      name="robots"
-      content="index, follow"
-    />
+    <meta name="robots" content={robots} />
 
-    <link rel="canonical" href={canonicalUrl} />
+    {canonical && <link rel="canonical" href={canonicalUrl} />}
 
     <link
       rel="icon"
@@ -87,7 +88,7 @@ const ogImage = `${siteUrl}/logo-rclc.png`;
 
     <meta
       name="twitter:card"
-      content="summary"
+      content="summary_large_image"
     />
 
     <meta
