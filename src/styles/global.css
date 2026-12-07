@@ -16,6 +16,8 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
+  overflow-y: auto;
 }
 
 body {
@@ -24,6 +26,8 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  overflow-x: clip;
+  overflow-y: auto;
 }
 
 a {
@@ -37,6 +41,12 @@ img {
 
 main {
   flex: 1;
+}
+
+main,
+section,
+.container {
+  max-width: 100%;
 }
 
 .container {

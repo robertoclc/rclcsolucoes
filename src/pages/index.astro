@@ -1,4 +1,6 @@
 ---
+import { Image } from "astro:assets";
+import googleImg from "../assets/google-meu-negocio-rclc.webp";
 import Layout from "../layouts/Layout.astro";
 import Header from "../components/Header.astro";
 import Hero from "../components/Hero.astro";
@@ -21,13 +23,13 @@ const description =
       <div class="container">
         <div class="google-content">
           <div class="google-image">
-            <img
-              src="/images/google-meu-negocio-rclc.webp"
+            <Image
+              src={googleImg}
               alt="RCLC - Soluções para destacar sua empresa nas pesquisas do Google e no Google Maps"
+              widths={[360, 540, 651]}
+              sizes="(max-width: 768px) 92vw, 500px"
               loading="eager"
               fetchpriority="high"
-              width="651"
-              height="976"
             />
           </div>
 

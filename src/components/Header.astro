@@ -1,11 +1,17 @@
+---
+import { Image } from "astro:assets";
+import logoRclc from "../assets/logo-rclc-header.webp";
+---
+
 <header class="site-header">
   <div class="container header-inner">
     <a href="/" class="logo" aria-label="Página inicial da RCLC – Soluções">
-      <img
-        src="/images/logo-rclc-header.webp"
+      <Image
+        src={logoRclc}
         alt="Logomarca da RCLC com símbolo azul e laranja"
-        width="1016"
-        height="423"
+        widths={[125, 155, 310]}
+        sizes="(max-width: 700px) 125px, (max-width: 900px) 135px, 155px"
+        loading="eager"
       />
     </a>
 
