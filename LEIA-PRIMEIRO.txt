@@ -1,0 +1,10 @@
+ARAÚJO'S FESTAS — ARQUIVOS DO PORTFÓLIO
+
+Copie/substitua as pastas e arquivos deste pacote na raiz do projeto Astro.
+
+Arquivos incluídos:
+- src/pages/portfolio/araujos-festas/index.astro (página individual)
+- src/components/Portfolio.astro (cartão adicionado à listagem)
+- public/portfolio/araujos-festas.webp (logomarca usada na página e no cartão)
+
+O pacote não publica o site nem altera GitHub/Cloudflare. Depois de copiar, execute o teste local de build.

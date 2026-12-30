@@ -1,14 +1,13 @@
-
 ---
 import Layout from "../../../layouts/Layout.astro";
 import Header from "../../../components/Header.astro";
 import Footer from "../../../components/Footer.astro";
 
 const title =
-  "Bijucas Tour | Projeto Digital para Turismo | RCLC";
+  "Bijucas Tour | Proposta de Atualização de Logomarca | RCLC";
 
 const description =
-  "Conheça o projeto Bijucas Tour, desenvolvido pela RCLC para apresentar serviços e experiências de turismo com informações organizadas e presença digital profissional.";
+  "Conheça a proposta de atualização da logomarca da Bijucas Tour apresentada pela RCLC.";
 ---
 <Layout title={title} description={description}>
   <div class="page">
@@ -25,8 +24,7 @@ const description =
           <h1>Bijucas Tour</h1>
 
           <p class="intro">
-            Projeto digital voltado para apresentação de serviços
-            e experiências relacionadas ao turismo.
+            Apresentação de uma proposta de atualização da logomarca da empresa.
           </p>
         </div>
       </section>
@@ -36,25 +34,27 @@ const description =
           <div class="project-image">
             <img
               src="/portfolio/bijucas-tour.webp"
-              alt="Peças de identidade visual da Bijucas Tour com globo, avião e nome da empresa de turismo"
-            width="1774" height="887" />
+              alt="Apresentação da proposta de atualização da logomarca Bijucas Tour, com globo terrestre e avião"
+              width="1774"
+              height="887"
+            />
           </div>
 
           <div class="project-info">
-            <span class="category">PRESENÇA DIGITAL</span>
+            <span class="category">IDENTIDADE VISUAL</span>
 
             <h2>Sobre o projeto</h2>
 
             <p>
-              O Bijucas Tour é um projeto digital desenvolvido pela RCLC
-              para apresentar serviços e experiências relacionadas ao
-              turismo de forma organizada e profissional.
+              A RCLC desenvolveu e apresentou uma proposta de atualização da
+              logomarca da Bijucas Tour, buscando uma apresentação visual
+              renovada para a marca.
             </p>
 
             <p>
-              A solução valoriza a apresentação das informações e a
-              experiência do usuário, facilitando o acesso aos conteúdos
-              e aos serviços oferecidos.
+              O trabalho foi direcionado à criação e apresentação de uma nova
+              opção de identidade visual, sem envolver desenvolvimento de site
+              ou de outras soluções digitais.
             </p>
 
             <a href="/contato" class="button">
@@ -151,8 +151,7 @@ const description =
 
   .project-image img {
     display: block;
-    width: 62%;
-    max-width: 225px;
+    width: 100%;
     height: auto;
     object-fit: contain;
   }
@@ -217,11 +216,6 @@ const description =
     .project-image {
       min-height: 190px;
     }
-
-    .project-image img {
-      width: 52%;
-      max-width: 210px;
-    }
   }
 
   @media (max-width: 600px) {
@@ -239,10 +233,6 @@ const description =
 
     .project-image {
       min-height: 180px;
-    }
-
-    .project-image img {
-      width: 55%;
     }
   }
 </style>

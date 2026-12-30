@@ -1,0 +1,19 @@
+ORDEM CRONOLÓGICA DO PORTFÓLIO RCLC
+
+Substitua o arquivo:
+src/components/Portfolio.astro
+
+Ordem definida pelo usuário:
+1. Araújo's Festas Gourmet & Gastronomia
+2. Dossiê da Eternidade
+3. Bistrô dos Sabores
+4. Bijucas Tour
+5. QuizTimePlay
+6. MR D Crash Recovery
+7. Cuide.me
+8. Casa Jardim Piscina 360
+9. Mamãe e o Intercâmbio
+10. Scientia Essencial
+11. Flashes Inteligentes
+
+O visual e o conteúdo dos cartões foram preservados, inclusive a descrição corrigida de Bijucas Tour.

@@ -1,0 +1,9 @@
+CORREÇÃO DO CASE BIJUCAS TOUR
+
+Substitua os dois arquivos nos mesmos caminhos dentro do projeto: 
+- src/components/Portfolio.astro
+- src/pages/portfolio/bijucas-tour/index.astro
+
+A imagem existente public/portfolio/bijucas-tour.webp é mantida.
+
+Ajuste: o trabalho passa a ser descrito como apresentação de proposta de atualização da logomarca, sem atribuir desenvolvimento de presença digital, site ou plataforma.
