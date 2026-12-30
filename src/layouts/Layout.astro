@@ -1,4 +1,3 @@
-
 ---
 import "../styles/global.css";
 
@@ -7,6 +6,7 @@ interface Props {
   description?: string;
   robots?: string;
   canonical?: boolean;
+  canonicalHref?: string;
 }
 
 const {
@@ -15,90 +15,50 @@ const {
     "A RCLC – Soluções ajuda empresas a fortalecer sua presença digital, apresentar seus produtos e serviços e facilitar o contato com clientes.",
   robots = "index, follow",
   canonical = true,
+  canonicalHref,
 } = Astro.props;
 
 const siteUrl = "https://rclcsolucoes.com.br";
 
+const rawPathname = Astro.url.pathname || "/";
 const canonicalPath =
-  Astro.url.pathname === "/"
+  rawPathname === "/"
     ? "/"
-    : Astro.url.pathname.replace(/\/index\.html$/, "").replace(/\.html$/, "").replace(/\/+$/, "");
+    : rawPathname
+        .replace(/\/index\.html$/i, "")
+        .replace(/\.html$/i, "")
+        .replace(/\/+$/, "") || "/";
 
-const canonicalUrl = new URL(canonicalPath, siteUrl).toString();
+const canonicalUrl = canonicalHref ?? new URL(canonicalPath, siteUrl).toString();
 
 const ogImage = `${siteUrl}/images/logo-rclc.webp`;
 ---
 
 <!doctype html>
-
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
 
     <title>{title}</title>
-
     <meta name="description" content={description} />
-
     <meta name="robots" content={robots} />
 
     {canonical && <link rel="canonical" href={canonicalUrl} />}
 
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="/favicon.svg"
-    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-    <meta
-      property="og:type"
-      content="website"
-    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:locale" content="pt_BR" />
 
-    <meta
-      property="og:title"
-      content={title}
-    />
-
-    <meta
-      property="og:description"
-      content={description}
-    />
-
-    <meta
-      property="og:url"
-      content={canonicalUrl}
-    />
-
-    <meta
-      property="og:image"
-      content={ogImage}
-    />
-
-    <meta
-      property="og:locale"
-      content="pt_BR"
-    />
-
-    <meta
-      name="twitter:card"
-      content="summary_large_image"
-    />
-
-    <meta
-      name="twitter:title"
-      content={title}
-    />
-
-    <meta
-      name="twitter:description"
-      content={description}
-    />
-
-    <meta
-      name="twitter:image"
-      content={ogImage}
-    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
 
     <script
       type="application/ld+json"
@@ -109,6 +69,7 @@ const ogImage = `${siteUrl}/images/logo-rclc.webp`;
         "url": siteUrl,
         "logo": ogImage,
         "email": "contato@rclcsolucoes.com.br",
+        "telephone": "+55-21-99354-8498",
         "sameAs": [
           "https://www.facebook.com/rclc.solucoes.gerenciais",
           "https://www.instagram.com/rclcsolucoes/",
